@@ -1,6 +1,6 @@
 # About EasyLCD
 
-EasyLCD was built to make it easy to quickly display a `void* buffer` inside of a window. It was also built to make simulating an LCD on an embedded device simple. EasyLCD is able to handle a variety of different pixel formats. EasyLCD will be avaiable in both C (Struct Pointers) and C++ (Classes).
+EasyLCD is an SDL2 wrapper, and was built to make it easy to quickly display a `void* buffer` inside of a window. It was also built to make simulating an LCD on an embedded device simple, being able to handle a variety of different pixel formats. EasyLCD will be avaiable in both C (Struct Pointers) and C++ (Classes).
 
 Example Code:
 ```
@@ -10,7 +10,7 @@ int main() {
 	EasyLCD_Config_All(&config, 640, 480, EasyLCD_Format_RGB888, 0);
 	EasyLCD_Context context;
 	if (EasyLCD_Initialize(&context, &config, 2, 0)) {
-		return -1;
+		return -1; // Failed to initialize SDL2
 	}
 	
 	// Rendering Code
