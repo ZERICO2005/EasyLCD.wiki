@@ -46,7 +46,7 @@ Padding is typically 0 or 4.
 
 # EasyLCD_Context
 
-## Primary
+## Primary Functions
 
 `int EasyLCD_Initialize(EasyLCD_Context* context, const EasyLCD_Config* config, uint8_t bufferCount, int windowResize)`<br>
 Initializes an EasyLCD_Context along with a SDL2 window and renderer. Supports either 2 or 3 buffers.
